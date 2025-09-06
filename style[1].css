@@ -1,0 +1,29 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: linear-gradient(135deg, #ffdde1, #ee9ca7);
+  margin: 0;
+  padding: 0;
+}
+.container {
+  padding: 20px;
+}
+header h1 {
+  color: #ff2e63;
+}
+.hidden {
+  display: none;
+}
+.controls button {
+  margin: 10px;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+footer {
+  margin-top: 40px;
+  font-style: italic;
+  color: #444;
+}
